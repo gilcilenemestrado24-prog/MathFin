@@ -1,0 +1,1 @@
+MathFin unificado — extraia todos os arquivos e envie à raiz do GitHub. Vercel: Other, build vazio, output .; HTTPS necessário para instalação e offline. Placar e rubrica locais; sem autenticação. Simulações fictícias. Jogos rápidos são treino sem pontos oficiais.
